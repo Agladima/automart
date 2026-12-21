@@ -26,6 +26,7 @@ import { MdHomeFilled } from 'react-icons/md'
 import { IoMdSearch } from 'react-icons/io'
 import { MdOutlineMessage } from 'react-icons/md'
 import { CgProfile } from 'react-icons/cg'
+import { MdAdminPanelSettings, MdStorefront } from 'react-icons/md'
 
 const menuItems = [
   { label: 'Dashboard', icon: LuLayoutDashboard, href: '/', key: 'dashboard' },
@@ -43,6 +44,8 @@ const menuItems = [
   { label: 'Settings', icon: IoSettingsOutline, href: '/password-security', key: 'settings' },
   { label: 'Help', icon: LuCircleHelp, href: '/help-support', key: 'help' },
   { label: 'LogOut', icon: IoLogOutOutline, href: '/logout-confirmation', key: 'logout' },
+  { label: 'Admin', icon: MdAdminPanelSettings, href: '/admin', key: 'admin' },
+  { label: 'Market', icon: MdStorefront, href: '/market', key: 'market' },
 ]
 
 export default function DashboardShell({

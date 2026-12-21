@@ -10,6 +10,7 @@ import { RiTruckLine } from 'react-icons/ri'
 import { GiMegaphone } from 'react-icons/gi'
 import { PiBookOpenText } from 'react-icons/pi'
 import { CiMail } from 'react-icons/ci'
+import { MdAdminPanelSettings, MdStorefront } from 'react-icons/md'
 
 const mobileMenuItems = [
   { label: 'Dashboard', icon: LuLayoutDashboard, href: '/', key: 'dashboard' },
@@ -27,6 +28,8 @@ const mobileMenuItems = [
   { label: 'Settings', icon: IoSettingsOutline, href: '/password-security', key: 'settings' },
   { label: 'Help', icon: LuCircleHelp, href: '/help-support', key: 'help' },
   { label: 'LogOut', icon: IoLogOutOutline, href: '/logout-confirmation', key: 'logout' },
+  { label: 'Admin', icon: MdAdminPanelSettings, href: '/admin', key: 'admin' },
+  { label: 'Market', icon: MdStorefront, href: '/market', key: 'market' },
 ]
 
 export default function MobileMenu({ activeItem, onClose }) {
